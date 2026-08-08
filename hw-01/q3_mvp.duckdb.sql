@@ -30,5 +30,5 @@ JOIN awards_players aw       ON aw.playerID = ptb.playerID
 JOIN batting_team_average bta ON bta.teamID = ptb.teamID
 JOIN people p                ON p.playerID = ptb.playerID
 WHERE ptb.g_batting > bta.avg_g_batting
-ORDER BY aw.award_years DESC, p.nameFirst
+ORDER BY aw.award_years DESC, p.nameGiven
 LIMIT 10;
